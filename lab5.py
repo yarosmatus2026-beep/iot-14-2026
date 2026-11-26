@@ -31,6 +31,8 @@ class Polynom:
     def get_perimetr(self):
         perimetr = 0
         n = len(self.points)
+        if n < 2:
+            return 0
         for num in range(n-1):
             curr_point = self.points[num]
             next_point = self.points[num+1]
